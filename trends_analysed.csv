@@ -1,0 +1,94 @@
+Unnamed: 0,post_id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+0,47687273,Git commands I run before reading any code,technology,1302,286,grepsedawk,2026-04-08 18:35:07,0.2194934765924789,True
+1,47692043,Muse Spark: Scaling Towards Personal Superintelligence,worldnews,100,48,chabons,2026-04-08 18:35:07,0.4752475247524752,False
+2,47694093,"One item purchased, Ten emails",technology,15,2,speckx,2026-04-08 18:35:08,0.125,False
+3,47689174,MegaTrain: Full Precision Training of 100B+ Parameter LLMs on a Single GPU,technology,188,40,chrsw,2026-04-08 18:35:09,0.21164021164021163,True
+4,47689237,US cities are axing Flock Safety surveillance technology,technology,453,253,giuliomagnifico,2026-04-08 18:35:11,0.5572687224669604,True
+5,47694036,Show HN: Orange Juice – Small UX improvements that make HN much easier to read,entertainment,9,1,latchkey,2026-04-08 18:35:11,0.1,False
+6,47690797,Show HN: Go-Bt: Minimalist Behavior Trees for Go,entertainment,32,3,rvitorper,2026-04-08 18:35:12,0.09090909090909091,False
+7,47676561,Teardown of unreleased LG Rollable shows why rollable phones aren't a thing,entertainment,37,14,DamnInteresting,2026-04-08 18:35:12,0.3684210526315789,False
+8,47685945,We moved Railway's frontend off Next.js. Builds went from 10+ mins to under 2,technology,112,95,bundie,2026-04-08 18:35:13,0.8407079646017699,False
+9,47692661,Show HN: TUI-use: Let AI agents control interactive terminal programs,technology,11,12,dreamsome,2026-04-08 18:35:13,1.0,False
+10,47691174,Show HN: Explore the Silk Roads through an interactive map,entertainment,32,4,intofarlands,2026-04-08 18:35:14,0.12121212121212122,False
+11,47656518,Your File System Is Already A Graph Database,technology,134,62,alxndr,2026-04-08 18:35:15,0.45925925925925926,False
+12,47689165,"Show HN: I pipe free sports streams into Jellyfin – no ads, just HLS",sports,68,19,pruz,2026-04-08 18:35:15,0.2753623188405797,False
+13,47661038,Show HN: I built a navigation app that displays weather along the route,entertainment,14,9,vkatluri,2026-04-08 18:35:16,0.6,False
+14,47657204,Show HN: We built a camera only robot vacuum for less than 300$ (Well almost),entertainment,90,39,indraneelpatil,2026-04-08 18:35:17,0.42857142857142855,False
+15,47690950,Show HN: BAREmail ʕ·ᴥ·ʔ – minimalist Gmail client for bad WiFi,technology,36,27,Virgo_matt,2026-04-08 18:35:18,0.7297297297297297,False
+16,47679121,Project Glasswing: Securing critical software for the AI era,technology,1463,778,Ryan5453,2026-04-08 18:35:19,0.5314207650273224,True
+17,47681112,Show HN: An interactive map of Tolkien's Middle-earth,entertainment,270,58,frasermarlow,2026-04-08 18:35:20,0.2140221402214022,True
+18,47690415,Show HN: We fingerprinted 178 AI models' writing styles and similarity clusters,technology,65,20,nuancedev,2026-04-08 18:35:21,0.30303030303030304,False
+19,47654629,The Harvard Library Passport,sports,38,13,fi-le,2026-04-08 18:35:21,0.3333333333333333,False
+20,47689550,"LLM plays an 8-bit Commander X16 game using structured ""smart senses""",technology,11,0,russellharper,2026-04-08 18:35:22,0.0,False
+21,47680309,Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon,entertainment,216,27,MediaSquirrel,2026-04-08 18:35:22,0.12442396313364056,True
+22,47624572,A database of analog cameras that can be 3D printed,technology,150,22,thomasjb,2026-04-08 18:35:22,0.1456953642384106,False
+23,47653642,Binary obfuscation used in AAA Games,sports,128,80,noztol,2026-04-08 18:35:23,0.6201550387596899,False
+24,47677853,GLM-5.1: Towards Long-Horizon Tasks,worldnews,601,245,zixuanlimit,2026-04-08 18:35:26,0.4069767441860465,True
+25,47672295,Every GPU That Mattered,technology,325,201,jonbaer,2026-04-08 18:35:32,0.6165644171779141,True
+26,47673360,Show HN: Brutalist Concrete Laptop Stand (2024),entertainment,769,232,sam-bee,2026-04-08 18:35:33,0.3012987012987013,True
+27,47687755,Struggle Against the Gods,technology,49,6,marcofloriano,2026-04-08 18:35:33,0.12,False
+28,47692291,"Digital Hopes, Real Power: How the Arab Spring Fueled a Global Surveillance Boom",worldnews,10,0,hn_acker,2026-04-08 18:35:34,0.0,False
+29,47680124,IPv6 is the only way forward,worldnews,92,275,quaintdev,2026-04-08 18:35:35,2.956989247311828,False
+30,47664836,AI helps add 10k more photos to OldNYC,technology,139,46,evakhoury,2026-04-08 18:35:35,0.32857142857142857,False
+31,47675625,Cloudflare targets 2029 for full post-quantum security,technology,375,112,ilreb,2026-04-08 18:35:36,0.2978723404255319,True
+32,47676557,Moving fast in hardware: lessons from lab to $100M ARR,worldnews,110,26,rryan,2026-04-08 18:35:38,0.23423423423423423,False
+33,47691409,Reproducibility and robustness of economics and political science research,science,5,0,lamename,2026-04-08 18:35:39,0.0,False
+34,47677241,Taste in the age of AI and LLMs,technology,262,201,speckx,2026-04-08 18:35:40,0.7642585551330798,True
+35,47690049,Amazon rewards loyal Kindle devotees by closing the book on old e-readers,worldnews,26,14,beardyw,2026-04-08 18:35:41,0.5185185185185185,False
+36,47675013,Dropping Cloudflare for Bunny.net,technology,405,202,shintoist,2026-04-08 18:35:41,0.4975369458128079,True
+37,47627217,Running out of disk space in production,science,215,119,romes,2026-04-08 18:35:42,0.5509259259259259,True
+38,47672318,Blackholing My Email,technology,175,35,semyonsh,2026-04-08 18:35:43,0.19886363636363635,True
+39,47673005,We found an undocumented bug in the Apollo 11 guidance computer code,technology,422,197,henrygarner,2026-04-08 18:35:44,0.4657210401891253,True
+40,47680532,"Cells for NetBSD: kernel-enforced, jail-like isolation",technology,53,12,akagusu,2026-04-08 18:35:45,0.2222222222222222,False
+41,47688582,Show HN: Voxcode: local speech to text and ripgrep = transcript and code context,technology,6,2,jensneuse,2026-04-08 18:35:46,0.2857142857142857,False
+42,47684506,LLM scraper bots are overloading acme.com's HTTPS server,technology,63,60,mjyut,2026-04-08 18:35:46,0.9375,False
+43,47680023,Tailslayer: Library for reducing tail latency in RAM reads,technology,66,19,hasheddan,2026-04-08 18:35:47,0.2835820895522388,False
+44,47674027,Show HN: A cartographer's attempt to realistically map Tolkien's world,entertainment,160,31,intofarlands,2026-04-08 18:35:47,0.19254658385093168,False
+45,47672778,Breaking the console: a brief history of video game security,sports,93,26,sprado,2026-04-08 18:35:48,0.2765957446808511,False
+46,47670981,"Three hundred synths, 3 hardware projects, and one app",worldnews,120,18,ductionist,2026-04-08 18:35:49,0.1487603305785124,False
+47,47674606,Show HN: Unicode Steganography,technology,27,5,PatrickVuscan,2026-04-08 18:35:49,0.17857142857142858,False
+48,47691869,Façade (2005 Video Game),sports,5,0,jjmarr,2026-04-08 18:35:50,0.0,False
+49,47673880,Show HN: Pion/handoff – Move WebRTC out of browser and into Go,entertainment,97,17,Sean-Der,2026-04-08 18:35:52,0.17346938775510204,False
+50,47666024,Show HN: Ghost Pepper – Local hold-to-talk speech-to-text for macOS,entertainment,461,195,MattHart88,2026-04-08 18:35:53,0.42207792207792205,True
+51,47636579,Show HN: Anos – a hand-written ~100KiB microkernel for x86-64 and RISC-V,entertainment,112,31,noone_youknow,2026-04-08 18:35:54,0.2743362831858407,False
+52,47673394,"Show HN: Stop paying for Dropbox/Google Drive, use your own S3 bucket instead",entertainment,244,198,Zm44,2026-04-08 18:35:55,0.8081632653061225,True
+53,47676044,Show HN: Finalrun – Spec-driven testing using English and vision for mobile apps,entertainment,26,12,ashish004,2026-04-08 18:35:55,0.4444444444444444,False
+54,47629021,Global Physics Photowalk: 2025 winners revealed,worldnews,26,1,ibobev,2026-04-08 18:35:58,0.037037037037037035,False
+55,47683613,ICE acknowledges it is using powerful spyware,worldnews,64,8,dnemmers,2026-04-08 18:35:58,0.12307692307692308,False
+56,47637828,Show HN: Tusk for macOS and Gnome,entertainment,119,46,factorialboy,2026-04-08 18:35:59,0.38333333333333336,False
+57,47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,537,162,akyuu,2026-04-08 18:35:59,0.30111524163568776,True
+58,47660954,German police name alleged leaders of GandCrab and REvil ransomware groups,worldnews,322,158,Bender,2026-04-08 18:36:01,0.4891640866873065,True
+59,47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,305,190,keepamovin,2026-04-08 18:36:05,0.6209150326797386,True
+60,47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,314,89,player_piano,2026-04-08 18:36:06,0.28253968253968254,True
+61,47665685,Show HN: TTF-DOOM – A raycaster running inside TrueType font hinting,entertainment,65,12,4RH1T3CT0R,2026-04-08 18:36:09,0.18181818181818182,False
+62,47677952,The Blueprint of a North Korean Attack on Open-Source,worldnews,29,11,brene,2026-04-08 18:36:10,0.36666666666666664,False
+63,47682098,Ex-Meta worker investigated for downloading 30k private Facebook photos,entertainment,92,39,1659447091,2026-04-08 18:36:10,0.41935483870967744,False
+64,47660853,Book review: There Is No Antimemetics Division,entertainment,278,225,ibobev,2026-04-08 18:36:10,0.8064516129032258,True
+65,47685704,How the Vision Pro Rollout Inflamed Tensions at Apple,sports,15,4,f_allwein,2026-04-08 18:36:11,0.25,False
+66,47665207,SOM: A minimal Smalltalk for teaching of and research on Virtual Machines,science,55,0,tosh,2026-04-08 18:36:13,0.0,False
+67,47650502,Computational Physics (2nd Edition) (2025),science,184,22,teleforce,2026-04-08 18:36:14,0.11891891891891893,True
+68,47655392,Show HN: I made a YouTube search form with advanced filters,entertainment,319,201,nevernothing,2026-04-08 18:36:16,0.628125,True
+69,47637377,LÖVE: 2D Game Framework for Lua,sports,414,215,cl3misch,2026-04-08 18:36:16,0.5180722891566265,True
+70,47655268,"Show HN: Modo – I built an open-source alternative to Kiro, Cursor, and Windsurf",entertainment,100,28,mohshomis,2026-04-08 18:36:23,0.27722772277227725,False
+71,47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,974,618,zaikunzhang,2026-04-08 18:36:24,0.6338461538461538,True
+72,47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,116,65,salt4034,2026-04-08 18:36:26,0.5555555555555556,False
+73,47662429,Show HN: Weird Clocks,entertainment,50,16,vunderba,2026-04-08 18:36:27,0.3137254901960784,False
+74,47674662,Show HN: A social feed with no algo where communities decide what gets seen,entertainment,9,5,smnkgv,2026-04-08 18:36:27,0.5,False
+75,47638498,Show HN: AdaShape-3D modeler for intuitive 3D printing parts / Windows 11,entertainment,32,31,fsloth,2026-04-08 18:36:27,0.9393939393939394,False
+76,47642601,Show HN: M. C. Escher spiral in WebGL inspired by 3Blue1Brown,entertainment,175,32,laszlokorte,2026-04-08 18:36:28,0.18181818181818182,True
+77,47686058,Inside a huge compound where 10k workers scammed people globally,worldnews,8,0,ece,2026-04-08 18:36:32,0.0,False
+78,47681453,"Sports bets on prediction markets ruled to be ""swaps,"" exempt from state laws",sports,19,6,nradov,2026-04-08 18:36:38,0.3,False
+79,47648404,My Google Workspace account suspension,science,369,218,zenincognito,2026-04-08 18:36:59,0.5891891891891892,True
+80,47680611,"Iranian hackers launching disruptive attacks at U.S. energy, water targets [pdf]",worldnews,32,6,lschueller,2026-04-08 18:36:59,0.18181818181818182,False
+81,47629485,A case study in testing with 100+ Claude agents in parallel,science,66,54,thejash,2026-04-08 18:37:05,0.8059701492537313,False
+83,47639727,"When legal sports betting surges, so do Americans' financial problems",sports,221,146,pseudolus,2026-04-08 18:37:13,0.6576576576576577,True
+84,47675835,Wireless Festival cancelled after government stops Kanye West entering UK,worldnews,13,1,manarth,2026-04-08 18:37:15,0.07142857142857142,False
+85,47667008,Show HN: I built a site that turns your Steam gaming hours into a RL skill tree,sports,8,7,naorz,2026-04-08 18:37:20,0.7777777777777778,False
+86,47633676,"Extra usage credit for Pro, Max, and Team plans",sports,64,62,angst,2026-04-08 18:37:24,0.9538461538461539,False
+87,47644726,"Power-washing, pool-cleaning and mowing – playing games about mundane jobs",sports,24,4,andsoitis,2026-04-08 18:37:29,0.16,False
+88,47641615,Sopwith – 1984 Game (2000),sports,99,42,elvis70,2026-04-08 18:37:41,0.42,False
+89,47681094,"Al-Khwarizmi (""Algorithm"")",worldnews,8,1,profsummergig,2026-04-08 18:37:44,0.1111111111111111,False
+90,47645817,How Pope Leo is pushing back on divine justification of war,worldnews,77,42,1659447091,2026-04-08 18:37:46,0.5384615384615384,False
+91,47669649,Global Fuel Shortage Pushes Governments Toward Demand Controls,worldnews,15,14,toomuchtodo,2026-04-08 18:37:47,0.875,False
+92,47653036,Satellite firm Planet Labs to indefinitely withold Iran war imagery,worldnews,42,12,anigbrowl,2026-04-08 18:37:53,0.27906976744186046,False
+93,47673182,Health benefits of Paris climate goals could save lives by 2040,worldnews,7,0,lentoutcry,2026-04-08 18:38:00,0.0,False
